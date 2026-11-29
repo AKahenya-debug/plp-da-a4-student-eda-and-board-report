@@ -21,13 +21,23 @@ The second engagement analyses 1,000 synthetic sales orders from five branches b
 
 The analysis examines revenue by branch, product, sales channel, month and product price band.
 
-## Five Key Duka Sales Insights
+
+## Engagement 1: Five Key Student Performance Findings
+
+1. The overall average student score was 72.01 out of 100.
+2. 56% of students were Meeting expectations, 35.75% were Exceeding expectations, and 8.25% were At Risk.
+3. Kisumu recorded the highest county average score at 73.07, while Turkana recorded the lowest at 70.97.
+4. Private schools averaged 76.01 compared with 70.46 in public schools, a difference of 5.55 points.
+5. Study hours had a stronger positive correlation with average scores (0.70) than attendance rate (0.36).
+
+## Engagement 2: Five Key Duka Sales Insights
 
 1. Total revenue was KES 71,792,500 across 1,000 orders.
 2. Nairobi was the leading branch, contributing 36.36% of revenue.
 3. Laptops generated 57.85% of total revenue.
 4. In-store sales contributed 57.07% of revenue.
 5. Premium products generated 97.17% of total revenue, while April recorded the highest monthly revenue.
+
 
 ## Project Files
 
